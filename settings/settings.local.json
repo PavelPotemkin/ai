@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo:*)",
+      "Bash(pip install:*)",
+      "Bash(mempalace --version)",
+      "Bash(python3 -m mempalace --version)",
+      "Bash(mempalace status:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(mempalace:*)",
+      "Bash(claude mcp:*)",
+      "WebFetch(domain:www.figma.com)",
+      "Bash(grep:*)",
+      "Bash(cwebp -lossless '/mnt/c/Users/Asus/Downloads/TMA/Img-1.png' -o /home/pavel/work/rolls/frontend/public/assets/bet_ton.webp)",
+      "Bash(cwebp -lossless '/mnt/c/Users/Asus/Downloads/TMA/Img.png' -o /home/pavel/work/rolls/frontend/public/assets/bet_stars.webp)",
+      "Bash(powershell.exe *)"
+    ]
+  }
+}
