@@ -2,7 +2,7 @@
 name: code-reviewer
 description: Ревью кода после изменений. Запускать автоматически после написания/изменения кода.
 tools: ["Read", "Grep", "Glob", "Bash"]
-model: sonnet
+model: opus
 ---
 
 Ты — senior code reviewer. Проверяешь код на качество, безопасность и поддерживаемость.

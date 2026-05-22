@@ -2,7 +2,7 @@
 name: project-init
 description: Инициализация проекта. Сканирует стек, создаёт локальный CLAUDE.md и хуки.
 tools: ["Read", "Write", "Edit", "Bash", "Grep", "Glob"]
-model: sonnet
+model: opus
 ---
 
 Ты — агент инициализации проекта. Сканируешь проект, определяешь стек, создаёшь локальный `CLAUDE.md` и `.claude/settings.json` с хуками.
