@@ -56,7 +56,7 @@ app/
 │       └── index.ts
 ├── shared/
 │   ├── services/
-│   │   └── http.ts                 # httpClient + request()
+│   │   └── api.ts                  # httpClient + request()
 │   ├── ui/                         # KIT-компоненты проекта
 │   │   ├── ui-button.vue
 │   │   ├── ui-input.vue
@@ -92,7 +92,7 @@ app/
 ## Анатомия модуля
 
 Обязательные:
-- `api.ts` — методы API только этой фичи, импортит `request`/`httpClient` из `~/shared/services/http`
+- `api.ts` — методы API только этой фичи, импортит `request`/`httpClient` из `~/shared/services/api`
 - `domain.ts` — Zod-схемы и типы
 - `hooks.ts` — композаблы (`use*Feature`, точечные хуки)
 - `components/` — UI этой фичи
@@ -187,7 +187,7 @@ definePageMeta({ middleware: 'auth' })
 
 ## Паттерны
 
-### shared/services/http.ts
+### shared/services/api.ts
 
 ```typescript
 export const httpClient = new HttpClient({
@@ -203,7 +203,7 @@ export function request<T>(opts: { method: string; path: string; schema: ZodType
 ### modules/catalog/api.ts
 
 ```typescript
-import { request } from '~/shared/services/http'
+import { request } from '~/shared/services/api'
 import { CatalogSchema, ProductSchema } from './domain'
 
 export const catalogApi = {
@@ -324,7 +324,7 @@ const onSubmit = async () => {
 
 1. Создать папку `modules/<name>/`
 2. `domain.ts` — Zod-схемы и типы
-3. `api.ts` — методы API через `request` из `~/shared/services/http`
+3. `api.ts` — методы API через `request` из `~/shared/services/api`
 4. `store.ts` — `useState`-обёртки (если у фичи есть стейт)
 5. `hooks.ts` — `use<Name>Feature()` с init/destroy
 6. `components/` — UI этой фичи
